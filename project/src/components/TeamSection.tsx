@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from 'react';
-import { GraduationCap, Award, Heart, Users, Shield, Smile } from 'lucide-react';
+import { Award, Heart, Users, Shield, Smile } from 'lucide-react';
 
 const TeamSection: React.FC = () => {
   const sectionRef = useRef<HTMLDivElement>(null);
